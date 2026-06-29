@@ -1,0 +1,69 @@
+[2026-06-27 15:12:34] Jumlah wajah berubah menjadi 0 | Screenshot: Screenshot\2026-06-27_15-12-34.jpg
+[2026-06-27 15:20:33] Jumlah wajah berubah menjadi 1 | Screenshot: Screenshot\2026-06-27_15-20-33.jpg
+[2026-06-27 15:20:36] Jumlah wajah berubah menjadi 0 | Screenshot: Screenshot\2026-06-27_15-20-36.jpg
+[2026-06-27 15:20:36] Jumlah wajah berubah menjadi 1 | Screenshot: Screenshot\2026-06-27_15-20-36.jpg
+[2026-06-27 15:20:36] Jumlah wajah berubah menjadi 0 | Screenshot: Screenshot\2026-06-27_15-20-36.jpg
+[2026-06-27 15:20:37] Jumlah wajah berubah menjadi 1 | Screenshot: Screenshot\2026-06-27_15-20-37.jpg
+[2026-06-27 15:20:37] Jumlah wajah berubah menjadi 0 | Screenshot: Screenshot\2026-06-27_15-20-37.jpg
+[2026-06-27 15:20:37] Jumlah wajah berubah menjadi 1 | Screenshot: Screenshot\2026-06-27_15-20-37.jpg
+[2026-06-27 15:20:38] Jumlah wajah berubah menjadi 0 | Screenshot: Screenshot\2026-06-27_15-20-38.jpg
+[2026-06-27 15:20:38] Jumlah wajah berubah menjadi 1 | Screenshot: Screenshot\2026-06-27_15-20-38.jpg
+[2026-06-27 15:20:39] Jumlah wajah berubah menjadi 2 | Screenshot: Screenshot\2026-06-27_15-20-39.jpg
+[2026-06-27 15:20:39] Jumlah wajah berubah menjadi 0 | Screenshot: Screenshot\2026-06-27_15-20-39.jpg
+[2026-06-27 15:20:39] Jumlah wajah berubah menjadi 1 | Screenshot: Screenshot\2026-06-27_15-20-39.jpg
+[2026-06-27 15:42:57] Jumlah wajah berubah menjadi 1 | Screenshot : Screenshot\2026-06-27_15-42-57.jpg
+[2026-06-27 15:43:03] Program dihentikan.
+[2026-06-27 16:14:26] Jumlah wajah berubah menjadi 1 (NORMAL)
+[2026-06-28 19:15:16] Jumlah wajah berubah menjadi 1 (NORMAL)
+[2026-06-28 19:15:23] Jumlah wajah berubah menjadi 0 (NORMAL)
+[2026-06-28 19:15:23] Jumlah wajah berubah menjadi 1 (NORMAL)
+[2026-06-28 19:15:25] Jumlah wajah berubah menjadi 0 (NORMAL)
+[2026-06-28 19:15:26] Jumlah wajah berubah menjadi 1 (NORMAL)
+[2026-06-28 19:15:26] Jumlah wajah berubah menjadi 2 (NORMAL)
+[2026-06-28 19:15:26] Jumlah wajah berubah menjadi 1 (NORMAL)
+[2026-06-28 19:15:26] Program dihentikan.
+[2026-06-29 11:10:52] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:10:52] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:10:52] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:10:53] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:10:53] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:10:53] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:10:54] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:10:54] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:10:54] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:10:55] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:10:56] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:10:56] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:10:56] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:10:56] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:10:56] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:10:57] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:10:57] Jumlah wajah = 2 | Status = NORMAL
+[2026-06-29 11:10:58] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:15:47] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:19:53] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:19:53] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:19:53] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:19:54] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:19:55] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:19:55] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:19:56] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 11:19:56] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:28:18] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:30:52] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 11:44:55] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 12:08:25] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 12:09:46] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 12:21:06] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 12:21:09] Jumlah wajah = 2 | Status = NORMAL
+[2026-06-29 12:21:10] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 12:28:45] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 12:28:48] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 13:17:11] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 13:17:12] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 13:17:34] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 13:35:45] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 13:35:49] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 13:35:52] Jumlah wajah = 0 | Status = NORMAL
+[2026-06-29 17:23:22] Jumlah wajah = 1 | Status = NORMAL
+[2026-06-29 17:29:34] Jumlah wajah = 1 | Status = NORMAL

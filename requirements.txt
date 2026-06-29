@@ -1,0 +1,6 @@
+opencv-python
+customtkinter
+Pillow
+openpyxl
+reportlab
+numpy
